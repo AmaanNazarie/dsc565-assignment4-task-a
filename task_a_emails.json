@@ -1,0 +1,37 @@
+[
+  {
+    "id": "A1",
+    "from": "Promotions <offers@example.com>",
+    "subject": "Discounted AI essay writer subscription",
+    "body": "Hi Amaan, buy our paid generative AI essay writer subscription today and get 50% off. This is an advertisement, not a DSC 565 class requirement.",
+    "expected": "ignore"
+  },
+  {
+    "id": "A2",
+    "from": "Project teammate <teammate@example.com>",
+    "subject": "Missing the next DSC 565 team meeting",
+    "body": "Hi Amaan, I am sick and will miss our next DSC 565 project team meeting. I have posted my notes in our shared folder. This is just to let you know; no reply or action is needed.",
+    "expected": "notify"
+  },
+  {
+    "id": "A3",
+    "from": "Classmate <classmate@example.com>",
+    "subject": "Question about few-shot examples",
+    "body": "Hi Amaan, for DSC 565, how should I choose few-shot examples and write a system prompt so the model follows our response format? Can you explain the prompt engineering approach?",
+    "expected": "Prompt Engineering"
+  },
+  {
+    "id": "A4",
+    "from": "Project teammate <teammate@example.com>",
+    "subject": "RAG chunking and embeddings",
+    "body": "Hi Amaan, for our DSC 565 RAG pipeline, how should we choose chunk size and overlap before creating embeddings and saving them in a vector database?",
+    "expected": "RAG"
+  },
+  {
+    "id": "A5",
+    "from": "Classmate <classmate@example.com>",
+    "subject": "Tool calling in a LangGraph agent",
+    "body": "Hi Amaan, for DSC 565, how can our AI agent decide when to call a tool, then return the result through a LangGraph workflow?",
+    "expected": "AI Agents"
+  }
+]

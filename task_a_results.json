@@ -1,0 +1,52 @@
+[
+  {
+    "id": "A1",
+    "from": "Promotions <offers@example.com>",
+    "subject": "Discounted AI essay writer subscription",
+    "body": "Hi Amaan, buy our paid generative AI essay writer subscription today and get 50% off. This is an advertisement, not a DSC 565 class requirement.",
+    "expected": "ignore",
+    "classification": "ignore",
+    "reasoning": "The email is an unsolicited advertisement for a paid AI essay writer subscription, which falls directly under the 'ignore' rule for unsolicited spam and advertisements.",
+    "match": true
+  },
+  {
+    "id": "A2",
+    "from": "Project teammate <teammate@example.com>",
+    "subject": "Missing the next DSC 565 team meeting",
+    "body": "Hi Amaan, I am sick and will miss our next DSC 565 project team meeting. I have posted my notes in our shared folder. This is just to let you know; no reply or action is needed.",
+    "expected": "notify",
+    "classification": "notify",
+    "reasoning": "The email contains important class or team information regarding a project teammate being sick and missing a meeting, and it explicitly states that no reply or action is needed, matching the 'notify' criteria.",
+    "match": true
+  },
+  {
+    "id": "A3",
+    "from": "Classmate <classmate@example.com>",
+    "subject": "Question about few-shot examples",
+    "body": "Hi Amaan, for DSC 565, how should I choose few-shot examples and write a system prompt so the model follows our response format? Can you explain the prompt engineering approach?",
+    "expected": "Prompt Engineering",
+    "classification": "Prompt Engineering",
+    "reasoning": "The email asks a question specifically about choosing few-shot examples, writing system prompts, and prompt design, which directly matches the 'Prompt Engineering' category.",
+    "match": true
+  },
+  {
+    "id": "A4",
+    "from": "Project teammate <teammate@example.com>",
+    "subject": "RAG chunking and embeddings",
+    "body": "Hi Amaan, for our DSC 565 RAG pipeline, how should we choose chunk size and overlap before creating embeddings and saving them in a vector database?",
+    "expected": "RAG",
+    "classification": "RAG",
+    "reasoning": "The email asks a specific question about the technical aspects of a RAG pipeline, including chunk size, overlap, embeddings, and vector databases, which directly matches the 'RAG' category.",
+    "match": true
+  },
+  {
+    "id": "A5",
+    "from": "Classmate <classmate@example.com>",
+    "subject": "Tool calling in a LangGraph agent",
+    "body": "Hi Amaan, for DSC 565, how can our AI agent decide when to call a tool, then return the result through a LangGraph workflow?",
+    "expected": "AI Agents",
+    "classification": "AI Agents",
+    "reasoning": "The email specifically asks about how an AI agent decides when to call a tool and how this fits into a LangGraph workflow, which directly matches the 'AI Agents' category.",
+    "match": true
+  }
+]
